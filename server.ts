@@ -22,7 +22,7 @@ const GITHUB_PROJECTS_FILE = path.join(DATA_DIR, 'github-projects.json');
 const DEFAULT_PROFILE: ProfileData = {
   name: 'Venish Ramani',
   role: 'Full-Stack Web Developer',
-  location: 'Bengaluru, India',
+  location: 'India',
   email: 'ramanivenish2004@gmail.com',
   headline: 'Building fast, clean web apps from API to interface.',
   bio: 'I’m a web developer specializing in React, Node.js, and RESTful APIs. I focus on clean component architecture, accessible layouts, and reliable backend services.',
