@@ -25,7 +25,7 @@ export function resolveAssetUrl(path: string): string {
 export const DEFAULT_PROFILE: ProfileData = {
   name: 'Venish Ramani',
   role: 'Full-Stack Web Developer',
-  location: 'Bengaluru, India',
+  location: 'India',
   email: 'ramanivenish2004@gmail.com',
   headline: 'Building fast, clean web apps from API to interface.',
   bio: 'I specialize in React, Node.js, and RESTful APIs—focusing on clean component architecture, accessible layouts, and reliable backend services.',
