@@ -4,7 +4,7 @@
     "role": "Full-Stack Web Developer",
     "organization": "Northstar Web Studio",
     "period": "2025 — Present",
-    "location": "Bengaluru",
+    "location": "",
     "summary": "Built production React + TypeScript web applications backed by Node.js and Express REST APIs, including authentication flows, role-based dashboards, and database integrations.",
     "outcome": "Shipped 6 full-stack web apps with 99+ Lighthouse scores",
     "stack": [
